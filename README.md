@@ -2,7 +2,7 @@
 
 ## Z budowy. Z Claude Code.
 
-**mgr inż. arch.** z uprawnieniami bez ograniczeń. 10 lat w branży — nie z teorii, z realnej pracy. 6 lat u **generalnego wykonawcy** — na wszystkich stanowiskach procesu inwestycyjnego: zakup działek, planowanie, projekt, budowa, uruchomienie, sprzedaż. **Nie typowy architekt za biurkiem — praktyk, który zna budowę od środka.**
+**mgr inż. arch.** z uprawnieniami bez ograniczeń. **15 lat doświadczenia** w branży — nie z teorii, z realnej pracy. 6 lat u **generalnego wykonawcy** — na wszystkich stanowiskach procesu inwestycyjnego: zakup działek, planowanie, projekt, budowa, uruchomienie, sprzedaż. **Nie typowy architekt za biurkiem — praktyk, który zna budowę od środka.**
 
 Od dwóch lat intensywnie wdrażam **agentów AI** w codzienną pracę inżynierską. Łączę to co w branży się nie łączy: realny plac budowy i Claude Code.
 
@@ -97,6 +97,7 @@ Chcesz AI w swojej firmie budowlanej? Pogadajmy.
 
 🌐 **[aiarch.pl](https://aiarch.pl)** — główna strona (w budowie)
 🌐 **[inzai.pl](https://inzai.pl)** — inżynier + AI
+🎨 **[renderai.pl](https://renderai.pl)** — wizualizacje architektoniczne AI
 💼 **[LinkedIn](https://www.linkedin.com/in/emil-marciniec-430b43410/)** — preferowany kontakt
 
 📍 Łódź, Polska
