@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="emil.jpeg" alt="Emil Marciniec — mgr inż. arch." width="700">
+</p>
+
 # Emil Marciniec
 
 ## Z budowy. Z Claude Code.
